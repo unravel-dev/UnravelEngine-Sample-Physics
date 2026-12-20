@@ -1,0 +1,42 @@
+{
+ "destructible": {
+  "version": 1,
+  "source": {
+   "uid": "790e9074-e0a4-605b-baab-e3bff1339e45"
+  },
+  "pattern": 4,
+  "piece_count": 24,
+  "chunk_count": 0,
+  "seed": 1,
+  "cluster_count": 3,
+  "cluster_spread": 0.15000000596046449,
+  "radial_center": {
+   "x": 0.0,
+   "y": 0.0,
+   "z": 0.0
+  },
+  "radial_axis": 0,
+  "radial_rings": 4,
+  "radial_sectors": 8,
+  "radial_jitter": 0.30000001192092898,
+  "slice_axis": 0,
+  "slice_count": 6,
+  "slice_jitter": 0.20000000298023225,
+  "brick_size": {
+   "x": 0.5,
+   "y": 0.25,
+   "z": 0.30000001192092898
+  },
+  "brick_row_offset": 0.5,
+  "interior_material": {
+   "uid": "3c5cc0e0-9be8-5b4f-9682-24972108c5db"
+  },
+  "interior_uv_scale": 0.5,
+  "min_piece_volume": 0.0,
+  "cut_scale": {
+   "x": 6.0,
+   "y": 2.5,
+   "z": 0.30000001192092898
+  }
+ }
+}

@@ -25,6 +25,9 @@ namespace PhysicsSample
         [Tooltip("Impulse of a push, in newton seconds.")]
         public float pushImpulse = 60.0f;
 
+        [Tooltip("Impulse a push breaks the bonds of a destructible with, in newton seconds: enough to knock a brick out of a wall. The pieces it breaks off fly with the push's own impulse.")]
+        public float breakImpulse = 1500.0f;
+
         [Tooltip("Layers the tool hits.")]
         public LayerMask hitLayers = LayerMask.Everything;
 
@@ -207,6 +210,13 @@ namespace PhysicsSample
             if (character != null)
             {
                 character.TakeHit(hit.entity, hit.point, impulse);
+                return;
+            }
+            var destructible = hit.entity.GetComponent<DestructibleComponent>();
+            if (destructible != null)
+            {
+                // The blow lands on the piece the aim hit and throws what it breaks off along the view.
+                destructible.ApplyDamage(hit.point, breakImpulse, 0.0f, impulse);
                 return;
             }
             var ragdoll = FindRagdoll(hit.entity);

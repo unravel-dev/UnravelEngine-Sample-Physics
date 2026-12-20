@@ -6,7 +6,7 @@ namespace PhysicsSample
     /// <summary>
     /// One exhibit of the playground: what the visitor reads on the screen near it, where the station menu puts them,
     /// and what <see cref="ResetStation"/> puts back. Every dynamic body under the station entity returns to where it
-    /// started.
+    /// started, and every destructible stands there whole again.
     /// </summary>
     public class Station : ScriptComponent
     {
@@ -33,6 +33,9 @@ namespace PhysicsSample
         private readonly List<Entity> bodies = new List<Entity>();
         private readonly List<Vector3> positions = new List<Vector3>();
         private readonly List<Quaternion> rotations = new List<Quaternion>();
+        private readonly List<Entity> destructibles = new List<Entity>();
+        private readonly List<Vector3> destructiblePositions = new List<Vector3>();
+        private readonly List<Quaternion> destructibleRotations = new List<Quaternion>();
 
         /// <summary>Every station of the scene, in menu order.</summary>
         public static List<Station> All()
@@ -53,7 +56,7 @@ namespace PhysicsSample
 
         /// <summary>
         /// Puts every part of the station back as play started (<see cref="StationPart"/>), then every dynamic body
-        /// where it started, at rest, and repairs the broken joints.
+        /// where it started, at rest, repairs the broken joints and makes every destructible whole where it stood.
         /// </summary>
         public void ResetStation()
         {
@@ -81,6 +84,17 @@ namespace PhysicsSample
                     joint.Repair();
                 }
             }
+            for (int i = 0; i < destructibles.Count; ++i)
+            {
+                if (!destructibles[i])
+                {
+                    continue;
+                }
+                // A crate that fell as one body moved its entity: it stands where it started again.
+                destructibles[i].transform.position = destructiblePositions[i];
+                destructibles[i].transform.rotation = destructibleRotations[i];
+                destructibles[i].GetComponent<DestructibleComponent>().Repair();
+            }
         }
 
         private void Remember(Entity entity)
@@ -91,6 +105,12 @@ namespace PhysicsSample
                 bodies.Add(entity);
                 positions.Add(entity.transform.position);
                 rotations.Add(entity.transform.rotation);
+            }
+            if (entity.GetComponent<DestructibleComponent>() != null)
+            {
+                destructibles.Add(entity);
+                destructiblePositions.Add(entity.transform.position);
+                destructibleRotations.Add(entity.transform.rotation);
             }
             foreach (var child in entity.transform.children)
             {

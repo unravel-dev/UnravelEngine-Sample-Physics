@@ -2,7 +2,7 @@
 
 ![Physics Playground](thumbnail.jpg)
 
-A walkable playground of six stations around a central plaza. Each station shows a group of the engine's physics
+A walkable playground of seven stations around a central plaza. Each station shows a group of the engine's physics
 features and lets you try them with a physics tool: push bodies, carry and throw them, press buttons, drive a
 buggy and knock mannequins over. A sample project for [Unravel Engine](https://github.com/unravel-dev/UnravelEngine).
 
@@ -20,7 +20,7 @@ the editor. Open `data/Scenes/Playground.spfb` and press Play; it is also the st
 | Carry a body, throw it | Hold right click; left click throws, the wheel moves it nearer or further | Y grabs and puts down, B throws | Grab, then Throw or Drop |
 | Use a button or barrel, get in or out of the buggy | E | X | Use |
 | Put the station back as it started | R | - | Reset |
-| Go to a station | 1 - 6, Tab opens the station menu | - | Stations |
+| Go to a station | 1 - 7, Tab opens the station menu | - | Stations |
 | Show the controls | F1 | - | Help |
 | Free the cursor for the menus | Esc, click the view to look again | - | - |
 
@@ -103,6 +103,23 @@ evenly at any frame rate.
   bodies pass and what they weigh.
 - A cart sweeps its box ahead with `Physics.BoxCastAll` and waits while anything is on its track.
 
+### 7. Destruction
+
+Each object is a destructible asset: pieces cut from a model when it compiles, held together by bonds. Hits, blasts
+and scripts break the bonds, and a part that loses its hold becomes a body of its own.
+
+- A brick wall stands on its bottom row. A click knocks bricks out along the view (`DestructibleComponent.ApplyDamage`
+  with a push), the cannon's 60 kg ball breaks them by its mass and speed where it lands and goes on through the hole,
+  and the charge blows a hole and throws the bricks out of the back of the wall. A brick that loses its way down to
+  the bottom row falls. The sign above it reads how much of the wall is broken.
+- A glass pane breaks into rings of shards around its middle, held where they touch the frame; its pieces are weak,
+  so a thrown ball goes through.
+- A beam in slices rests on two blocks. The weight drops 150 kg on it and breaks it where it lands, and the slices
+  that lose their hold on the blocks fall.
+- A stack of crates: nothing holds them, so each falls whole until a hit cracks it.
+- Breaking pieces play a sound for their material (`BreakSound`) and leave a puff of dust. Reset makes every object
+  whole again, and the pieces that fell clear away after a while.
+
 ## Screenshots
 
 | | |
@@ -115,7 +132,7 @@ evenly at any frame rate.
 
 | Path | What it holds |
 |---|---|
-| `data/Scenes/Playground.spfb` | The playground: plaza, six stations, player, buggy and HUD. |
+| `data/Scenes/Playground.spfb` | The playground: plaza, seven stations, player, buggy and HUD. |
 | `data/Scripts/Core` | `Hud` (the HUD's data model), `Station` (station text, menu, reset), `StationPart`, `Interactable`, `SlideGate`, `Nudge`, `ImpactSound`, `Heading` |
 | `data/Scripts/Player` | `FirstPersonController`, `PhysicsTool` |
 | `data/Scripts/Ragdolls` | `RagdollCharacter`, `RagdollLauncher` |
@@ -123,6 +140,9 @@ evenly at any frame rate.
 | `data/Scripts/Forces` | `ForceField`, `Buoyant`, `ExplosiveBarrel`, `GravitySwitch` |
 | `data/Scripts/Vehicles` | `Buggy` |
 | `data/Scripts/Queries` | `LaserScanner`, `ScannerGate`, `SweepCart` |
+| `data/Scripts/Destruction` | `Cannon`, `BreakSound`, `DamageReadout` |
+| `data/Destructibles` | The pieces of the wall, the glass pane, the beam and the crates, cut when they compile. |
+| `data/Prefabs/Break Dust.pfb` | The puff of dust where a piece breaks off. |
 | `data/UI/Hud.rhtml`, `Hud.rcss` | The HUD: crosshair, station card, menu, controls and touch buttons. |
 
 The scripts are in the namespace `PhysicsSample`.

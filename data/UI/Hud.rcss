@@ -450,7 +450,7 @@ body {
 		font-size: 12dp;
 	}
 
-	/* Six stations in two columns of three, each a row a thumb can hit. */
+	/* The stations in two columns, each a row a thumb can hit. */
 	.station-list {
 		display: flex;
 		flex-direction: row;

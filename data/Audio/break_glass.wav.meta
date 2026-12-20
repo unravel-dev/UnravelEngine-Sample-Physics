@@ -1,0 +1,35 @@
+{
+ "meta": {
+  "type": ".wav",
+  "uid": "3475f61e-aaaa-114e-8b61-1fc6d7963d67",
+  "importer": {
+   "polymorphic_id": 2147483649,
+   "polymorphic_name": "audio_importer_meta",
+   "ptr_wrapper": {
+    "id": 2147483649,
+    "data": {
+     "base_type": {},
+     "force_to_mono": false,
+     "compression": 0,
+     "platforms": {
+      "desktop": {
+       "is_overridden": false,
+       "compression": 0
+      },
+      "android": {
+       "is_overridden": false,
+       "compression": 0
+      },
+      "web": {
+       "is_overridden": false,
+       "compression": 0
+      }
+     }
+    }
+   }
+  },
+  "header": {
+   "polymorphic_id": 0
+  }
+ }
+}

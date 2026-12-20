@@ -1,0 +1,1103 @@
+{
+ "version": 1,
+ "statements": {
+  "overrides": [],
+  "removed_entities": [],
+  "removed_instances": []
+ },
+ "entities": [
+  {
+   "prefab_uid": "81a8fc5b-0374-b045-8154-cc3bfc92ec7d",
+   "uid": "cdbf606e-2d5b-7f46-9244-b5ec1588401d",
+   "components": {
+    "has_id_component": true,
+    "id_component": {
+     "id": "cdbf606e-2d5b-7f46-9244-b5ec1588401d"
+    },
+    "has_tag_component": true,
+    "tag_component": {
+     "name": "Break Dust",
+     "tag": ""
+    },
+    "has_layer_component": true,
+    "layer_component": {
+     "layers": {
+      "mask": 1
+     }
+    },
+    "has_prefab_id_component": true,
+    "prefab_id_component": {
+     "id": "81a8fc5b-0374-b045-8154-cc3bfc92ec7d",
+     "document": "7077237e-e0e7-c441-a9f0-e1719fc8ca66"
+    },
+    "has_transform_component": true,
+    "transform_component": {
+     "local_transform": {
+      "position": {
+       "x": 0.0,
+       "y": -50.0,
+       "z": 0.0
+      },
+      "rotation_euler": {
+       "x": 0.0,
+       "y": -0.0,
+       "z": 0.0
+      },
+      "scale": {
+       "x": 1.0,
+       "y": 1.0,
+       "z": 1.0
+      },
+      "skew": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0
+      }
+     },
+     "parent": {
+      "prefab_uid": "nil",
+      "uid": "nil"
+     },
+     "children": [],
+     "active": true
+    },
+    "has_particle_emitter_component": true,
+    "particle_emitter_component": {
+     "enabled": true,
+     "loop": false,
+     "duration": {
+      "count": 1.5
+     },
+     "start_delay": {
+      "count": 0.0
+     },
+     "prewarm": false,
+     "auto_play": true,
+     "lifetime": {
+      "min": 0.800000011920929,
+      "max": 1.600000023841858
+     },
+     "max_particles": 1024,
+     "simulation_space": 0,
+     "use_fixed_seed": false,
+     "random_seed": 0,
+     "emission_rate": 0.0,
+     "rate_over_distance": 0.0,
+     "bursts": [
+      {
+       "time": 0.0,
+       "count": {
+        "min": 10.0,
+        "max": 14.0
+       },
+       "cycles": 1,
+       "interval": 0.10000000149011612,
+       "probability": 1.0
+      }
+     ],
+     "spawn_along_path": 1.0,
+     "lifetime_by_emitter_speed_curve": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "lifetime_by_emitter_speed_range": {
+      "min": 0.0,
+      "max": 10.0
+     },
+     "shape": 0,
+     "shape_position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "shape_scale": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 0.5
+     },
+     "cone_angle": 25.0,
+     "torus_thickness": 0.25,
+     "shape_mesh": {
+      "uid": "nil"
+     },
+     "shape_mesh_mode": 0,
+     "spawn_location": 0,
+     "direction": 1,
+     "direction_spread": 0.0,
+     "start_speed": {
+      "min": 0.4000000059604645,
+      "max": 1.399999976158142
+     },
+     "speed_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "motion_easing": 0,
+     "drag": 2.0,
+     "gravity_scale": 0.0,
+     "acceleration": {
+      "x": 0.0,
+      "y": 0.30000001192092898,
+      "z": 0.0
+     },
+     "inherit_velocity": 0.0,
+     "turbulence_strength": 0.0,
+     "turbulence_frequency": 1.0,
+     "turbulence_speed": 0.5,
+     "turbulence_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "orbit_speed": 0.0,
+     "orbit_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "radial_speed": 0.0,
+     "radial_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "force_axis": {
+      "x": 0.0,
+      "y": 1.0,
+      "z": 0.0
+     },
+     "converge_to_point": false,
+     "converge_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "converge_target": {
+      "flags": 2,
+      "prefab_uid": "nil",
+      "uid": "nil"
+     },
+     "converge_offset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "collision": 0,
+     "collision_planes": [],
+     "collision_radius_scale": 1.0,
+     "restitution": 0.5,
+     "friction": 0.20000000298023225,
+     "max_bounces": 3,
+     "collide_with": 0,
+     "collision_layers": {
+      "mask": -1
+     },
+     "collision_quality": 1,
+     "rest_speed": 0.0,
+     "lifetime_loss": 0.0,
+     "bounce_scatter": 0.0,
+     "align_to_surface": false,
+     "collision_decal": {
+      "enabled": false,
+      "material": {
+       "uid": "nil"
+      },
+      "size": {
+       "min": 0.20000000298023225,
+       "max": 0.4000000059604645
+      },
+      "lifetime": 10.0,
+      "fade_out": 1.0,
+      "probability": 1.0,
+      "attach_to_entity": true
+     },
+     "sub_emitters": [],
+     "send_birth_events": false,
+     "send_death_events": false,
+     "send_collision_events": false,
+     "notify_hit_entities": false,
+     "size_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.3499999940395355,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.100000023841858,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value1": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.550000011920929,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.600000023841858,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "size_axes": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+     },
+     "size_axes_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value1": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value2": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "size_by_speed_multiplier": {
+      "min": 1.0,
+      "max": 1.0
+     },
+     "size_by_speed_speed_range": {
+      "min": 0.0,
+      "max": 10.0
+     },
+     "color_gradient": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.6200000047683716,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.10000000149011612,
+          "value": 0.6200000047683716,
+          "in_tangent": 0.07999998331069946,
+          "out_tangent": 0.07999998331069946,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 0.699999988079071,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value1": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.5799999833106995,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.10000000149011612,
+          "value": 0.5799999833106995,
+          "in_tangent": 0.10000002384185791,
+          "out_tangent": 0.10000002384185791,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 0.6800000071525574,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value2": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.5199999809265137,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.10000000149011612,
+          "value": 0.5199999809265137,
+          "in_tangent": 0.12000000476837158,
+          "out_tangent": 0.12000000476837158,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 0.6399999856948853,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value3": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.10000000149011612,
+          "value": 0.550000011920929,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "random_between_gradients": false,
+     "color_gradient_b": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.25,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.5,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.75,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value1": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.25,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.5,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.75,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value2": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.25,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.5,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.75,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value3": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.25,
+          "value": 1.0,
+          "in_tangent": 2.0,
+          "out_tangent": 2.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.5,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 0.75,
+          "value": 1.0,
+          "in_tangent": -2.0,
+          "out_tangent": -2.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "opacity": 1.0,
+     "color_intensity": 1.0,
+     "intensity_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "color_by_speed_gradient": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value1": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value2": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       },
+       "value3": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "color_by_speed_speed_range": {
+      "min": 0.0,
+      "max": 10.0
+     },
+     "start_rotation": {
+      "min": 0.0,
+      "max": 0.0
+     },
+     "spin_speed": {
+      "min": 0.0,
+      "max": 0.0
+     },
+     "spin_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "random_spin_direction": false,
+     "align_to_direction": false,
+     "texture_sheet_tiles": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "texture_sheet_cycles": 0.0,
+     "texture_sheet_randomize": false,
+     "texture_sheet_random_row": false,
+     "texture_sheet_use_frame_curve": false,
+     "texture_sheet_frame_curve": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 1.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "frame_blending": false,
+     "erosion_over_life": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "render_mode": 0,
+     "trail_length": 0.5,
+     "trail_width_end": 0.0,
+     "ribbon_texture_mode": 0,
+     "ribbon_tile_time": 0.25,
+     "stretch_length_scale": 1.0,
+     "stretch_speed_scale": 0.10000000149011612,
+     "stretch_camera_velocity_scale": 0.0,
+     "facing_axis": {
+      "x": 0.0,
+      "y": 1.0,
+      "z": 0.0
+     },
+     "render_mesh": {
+      "uid": "nil"
+     },
+     "render_material": {
+      "uid": "cd895725-f2bb-475c-98c2-b4bb350843c8"
+     },
+     "material_overrides": {
+      "material_type": "graph_material",
+      "graph_textures": {
+       "Texture": {
+        "uid": "cf533738-f55e-e64a-8502-9d7514cdfba1"
+       }
+      }
+     },
+     "custom_data_x": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "custom_data_y": {
+      "linked": true,
+      "channels": {
+       "value0": {
+        "keys": [
+         {
+          "position": 0.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         },
+         {
+          "position": 1.0,
+          "value": 0.0,
+          "in_tangent": 0.0,
+          "out_tangent": 0.0,
+          "interpolation": 1,
+          "tangent_mode": 0
+         }
+        ]
+       }
+      }
+     },
+     "mesh_cast_shadows": true,
+     "pivot": {
+      "x": 0.5,
+      "y": 0.5
+     },
+     "soft_fade_distance": 0.30000001192092898,
+     "camera_offset": 0.0,
+     "lighting": 1,
+     "ambient_light": 0,
+     "lighting_wrap": 0.5,
+     "receive_shadows": true,
+     "light_count": 0,
+     "light_intensity": 20.0,
+     "light_range": 3.0,
+     "light_color_from_particle": true,
+     "sort_mode": 0,
+     "sort_priority": 0,
+     "sort_backend": 1,
+     "culling_mode": 1,
+     "max_draw_distance": 0.0,
+     "draw_distance_fade": 2.0,
+     "camera_fade_range": {
+      "min": 0.0,
+      "max": 0.0
+     },
+     "max_screen_size": 0.0,
+     "subpixel_fade": false,
+     "bounds_mode": 0,
+     "fixed_bounds": {
+      "min": {
+       "x": -5.0,
+       "y": -5.0,
+       "z": -5.0
+      },
+      "max": {
+       "x": 5.0,
+       "y": 5.0,
+       "z": 5.0
+      }
+     },
+     "primitive": 0,
+     "cutout_alpha_threshold": 0.05000000074505806,
+     "half_resolution": false,
+     "taa_response": 0.5,
+     "write_velocity": false,
+     "velocity_alpha_threshold": 0.5,
+     "ribbon_facing": 0,
+     "ribbon_count": 1,
+     "ribbon_smoothing": 0
+    }
+   }
+  }
+ ]
+}

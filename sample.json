@@ -1,15 +1,18 @@
 {
   "schema": 1,
+  "version": 2,
   "title": "Physics Playground",
   "topic": "Physics",
-  "description": "Six stations around a plaza, walked in first person with a tool that pushes, carries and throws. Shows ragdolls that are knocked down and get up again, joints with motors, springs and break forces, physics materials, wind, water, magnets and explosions, a buggy on wheel joints, and ray, shape and overlap queries.",
+  "description": "Seven stations around a plaza, walked in first person with a tool that pushes, carries and throws. Shows ragdolls that are knocked down and get up again, joints with motors, springs and break forces, physics materials, wind, water, magnets and explosions, a buggy on wheel joints, ray, shape and overlap queries, and a wall, glass, a beam and crates that break into pieces.",
   "tags": [
     "Physics",
     "Ragdolls",
-    "Joints"
+    "Joints",
+    "Destruction"
   ],
   "icon": "bowling",
   "order": 30,
   "added": "2026-11-04",
-  "thumbnail": "thumbnail.jpg"
+  "thumbnail": "thumbnail.jpg",
+  "min_engine": "1.2.0-648"
 }
